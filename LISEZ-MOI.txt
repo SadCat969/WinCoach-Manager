@@ -1,0 +1,28 @@
+WINCOACH MANAGER v0.7 — INTERFACE HISTORIQUE RESTAURÉE + SUPABASE
+
+Cette version repart de l'interface complète v0.5.1 (navigation, tableau de bord,
+démarrages, fiche détaillée, formateurs, documents, menu rétractable et mode nuit),
+et remplace les données de démonstration par des lectures/écritures Supabase.
+
+Installation :
+- Décompresser l'archive.
+- Héberger index.html et supabase-config.js ensemble sur un hébergement HTTPS.
+- Se connecter avec un compte Supabase dont profiles.role vaut admin ou manager.
+
+Fonctions reliées :
+- Indicateurs et dossiers actifs/terminés.
+- Progression formation et paramétrage depuis checklist_items.
+- Détail pharmacie et historique activity_log.
+- Recherche/filtre des dossiers.
+- Affectation et retrait historisé de formateurs.
+- Liste des formateurs et indicateur de charge non bloquant.
+- Bibliothèque PDF via Storage et table documents.
+
+Limites connues :
+- Création des comptes formateurs : via Supabase Authentication > Users ; aucune clé service_role
+  n'est embarquée dans le navigateur.
+- La table activity_log doit autoriser l'insertion et la lecture selon les politiques RLS installées.
+- Le stockage suppose le bucket wincoach-documents et les politiques du script SQL.
+- Le test réel avec plusieurs comptes et fichiers n'a pas été effectué dans votre projet.
+- Pas de modification des checklists dans Manager : consultation uniquement.
+- L'application n'est pas déclarée prête pour production avant tests RLS et Storage.
