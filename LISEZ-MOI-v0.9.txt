@@ -1,0 +1,6 @@
+WINCOACH MANAGER v0.9 — gestion du coach principal
+
+Cette version permet de désigner le coach principal parmi les formateurs affectés. Le premier formateur ajouté devient coach si aucun coach n'est encore défini. Les autres restent des renforts. Si le coach est retiré, le premier formateur restant est promu automatiquement.
+
+Prérequis : exécuter la migration SQL WinCoach-Coach-Archivage-migration.sql avant de publier cette version.
+Conserver le fichier supabase-config.js actuel.
